@@ -1,8 +1,8 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { SplitText } from "gsap-trial/SplitText";
 import { ScrollSmoother } from "gsap/all"; 
-
+// ya agar Vite problem de to:
+import SplitText from "gsap/SplitText";
 interface ParaElement extends HTMLElement {
   anim?: gsap.core.Animation;
   split?: SplitText;
